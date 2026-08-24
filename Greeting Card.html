@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Muhammad Hafid Faizuddin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background: #064e3b;
+            background: radial-gradient(circle at center, #065f46 0%, #022c22 100%);
+            color: #ecfdf5;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Overlay Layar Pembuka */
+        #overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #022c22;
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        .overlay-content {
+            text-align: center;
+        }
+        .overlay-icon {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            animation: bounce 2s infinite;
+        }
+        .overlay-content p {
+            font-size: 1rem;
+            color: #a7f3d0;
+            margin-bottom: 20px;
+        }
+        .open-btn {
+            background: #f43f5e;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(244, 63, 94, 0.3);
+            transition: transform 0.2s ease;
+        }
+        .open-btn:active {
+            transform: scale(0.95);
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Tampilan Utama Kartu */
+        .bg-glow {
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(251, 113, 133, 0.2) 0%, rgba(0,0,0,0) 70%);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            animation: pulse 4s ease-in-out infinite alternate;
+        }
+        @keyframes pulse {
+            0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.6; }
+            100% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+        }
+        .card-container {
+            position: relative;
+            z-index: 1;
+            width: 90%;
+            max-width: 420px;
+            background: rgba(4, 47, 38, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(251, 113, 133, 0.25);
+            border-radius: 28px;
+            padding: 44px 30px;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .tag {
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #f43f5e;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.1rem;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 18px;
+            line-height: 1.3;
+        }
+        .divider-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 0 auto 24px auto;
+        }
+        .line {
+            width: 40px;
+            height: 1px;
+            background: rgba(251, 113, 133, 0.5);
+        }
+        .heart {
+            color: #f43f5e;
+            font-size: 0.8rem;
+        }
+        p {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #a7f3d0;
+            font-weight: 300;
+            margin-bottom: 32px;
+        }
+        .signature {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            color: #fda4af;
+            line-height: 1.2;
+        }
+        .signature-sub {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            color: #6ee7b7;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- OVERLAY LAYAR PEMBUKA -->
+    <div id="overlay">
+        <div class="overlay-content">
+            <div class="overlay-icon">💌</div>
+            <p>You've got a message</p>
+            <button class="open-btn" onclick="openCard()">Buka Kartu 🌸</button>
+        </div>
+    </div>
+
+    <!-- AUDIO PIXABAY PERTAMA -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="bg-glow"></div>
+
+    <!-- KARTU UCAPAN -->
+    <div class="card-container">
+        <div class="tag">Happy Birthday</div>
+        <h1>Muhammad Hafid<br>Faizuddin</h1>
+        
+        <div class="divider-icon">
+            <div class="line"></div>
+            <span class="heart">🌸</span>
+            <div class="line"></div>
+        </div>
+        
+        <p>Semoga setiap langkah di lembaran baru ini selalu dipenuhi ketenangan, kebahagiaan yang bertumbuh, dan hal-hal indah yang tak terduga ✨</p>
+        
+        <div class="signature-sub">Warmest Regards,</div>
+        <div class="signature">Annisa Fatu</div>
+    </div>
+
+    <!-- SCRIPT TRIGGER AUDIO -->
+    <script>
+        function openCard() {
+            const audio = document.getElementById('bgMusic');
+            const overlay = document.getElementById('overlay');
+            
+            // Memutar audio saat diklik
+            audio.play().catch(err => console.log("Audio play error:", err));
+
+            // Hilangkan overlay pembuka
+            overlay.style.opacity = '0';
+            setTimeout(() => {
+                overlay.style.display = 'none';
+            }, 500);
+        }
+    </script>
+</body>
+</html>
